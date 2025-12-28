@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314611059620",
+    "project_id": "my-awesome-f7f71",
+    "storage_bucket": "my-awesome-f7f71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314611059620:android:a145a94116ec20f3fdcf31",
+        "android_client_info": {
+          "package_name": "com.awesomeproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRtxJCzLBocWC0RasTYf3d-oFet45UKMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
